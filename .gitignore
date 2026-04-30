@@ -1,0 +1,27 @@
+# Config files - DO NOT COMMIT API KEYS
+config.json
+crash.log
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Large model files and binaries
+models/
+
+# Output files
+output/
+meeting_*.md
+transcript_*.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
